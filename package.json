@@ -1,0 +1,15 @@
+{
+  "name": "linux-explain",
+  "version": "1.0.0",
+  "description": "A simple CLI tool to explain Linux commands",
+  "main": "index.js",
+  "bin": {
+    "explain": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "linux", "commands", "explain"],
+  "author": "",
+  "license": "MIT"
+}
